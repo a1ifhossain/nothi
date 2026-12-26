@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nothi</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314532d'/><path d='M9 8h10l4 4v12H9z' fill='white'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Nothi <span lang="bn">নথি</span></h1>
+  <p>Ask your documents in Bangla or English. Every answer names its page.</p>
+</header>
+<main>
+  <aside aria-label="Documents">
+    <h2>Documents</h2>
+    <ul id="documents"></ul>
+    <label class="upload" id="drop">
+      <input type="file" id="file" accept="application/pdf" multiple>
+      <span id="upload-text">Add PDF files</span>
+    </label>
+    <p id="upload-error" class="error" role="alert"></p>
+  </aside>
+  <section class="talk">
+    <form id="form">
+      <label for="question" class="hidden">Question</label>
+      <input id="question" autocomplete="off" maxlength="500" placeholder="Type a question / প্রশ্ন লিখুন">
+      <button id="ask">Ask</button>
+    </form>
+    <div id="examples"></div>
+    <div id="result" aria-live="polite"></div>
+  </section>
+  <section class="page" aria-label="Cited page">
+    <p id="page-title">The cited page appears here.</p>
+    <img id="page" alt="" hidden>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
