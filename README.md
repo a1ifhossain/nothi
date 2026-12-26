@@ -6,6 +6,8 @@ Ask questions about PDF documents in Bangla or English and get an answer with th
 
 ![Asking in Bangla and English, and opening the cited page](docs/demo.gif)
 
+**[Watch the video](docs/demo.mp4)** (50 seconds, with captions)
+
 ## Features
 
 - Bangla and English questions over Bangla and English documents, in any combination
