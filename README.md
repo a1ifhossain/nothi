@@ -6,7 +6,9 @@ Ask questions about PDF documents in Bangla or English and get an answer with th
 
 ![Asking in Bangla and English, and opening the cited page](docs/demo.gif)
 
-**[Watch the video](docs/demo.mp4)** (50 seconds, with captions)
+**Demo video** (50 seconds, with captions; also in [docs](docs/demo.mp4)):
+
+https://github.com/user-attachments/assets/0505c5b4-384e-446d-ae7c-f63da7b4f793
 
 ## Features
 
